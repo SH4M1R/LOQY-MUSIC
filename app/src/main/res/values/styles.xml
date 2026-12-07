@@ -1,0 +1,9 @@
+<resources>
+  <style name="Theme.LOQYMusic" parent="android:style/Theme.Material.NoActionBar">
+    <item name="android:windowBackground">#090E15</item>
+    <item name="android:statusBarColor">#090E15</item>
+    <item name="android:navigationBarColor">#090E15</item>
+    <item name="android:windowLightStatusBar">false</item>
+    <item name="android:windowLightNavigationBar">false</item>
+  </style>
+</resources>

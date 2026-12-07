@@ -1,0 +1,14 @@
+LOQY MUSIC - PROYECTO ANDROID STUDIO
+
+1. Descomprime este ZIP en tu laptop.
+2. Abre la carpeta LOQY_Music con Android Studio.
+3. Verifica JDK 17 y Android SDK 35.
+4. Sincroniza Gradle.
+5. Build > Build APK(s).
+6. El APK saldrá en app/build/outputs/apk/debug/app-debug.apk.
+
+Android mínimo: 8.0 (API 26).
+Funciona offline y sin anuncios. Reproduce tus archivos locales.
+No es una app para acceder al catálogo de Spotify.
+
+NOTA: EL APK NO ESTÁ COMPILADO; SE ENTREGA EL CÓDIGO FUENTE.
